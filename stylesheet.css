@@ -362,12 +362,3 @@ h1.name { font-weight: 400; text-align: center; }
 footer { margin: 44px 2.5% 0; text-align: right; color: #666; }
 footer p, footer a { font-size: 12px; }
 @media (max-width: 600px) { .page { padding: 12px 16px 24px; } .profile-photo { width: 150px; } }
-
-/* Detailed diagrams need the full content width. */
-.publication-item { display: flex; flex-direction: column; align-items: stretch; gap: 18px; margin-top: 36px; padding-bottom: 30px; border-bottom: 1px solid #eee; }
-.publication-content { order: 0; }
-.publication-figure { order: 1; display: block; width: 100%; text-align: center; cursor: zoom-in; }
-.publication-figure .publication-thumbnail { width: 100%; max-width: none; max-height: none; height: auto; }
-.publication-figure-spice .publication-thumbnail { width: min(100%, 416px); margin: 0 auto; }
-.figure-caption { display: block; margin-top: 10px; font-size: 13px; }
-.research-note { display: inline-block; line-height: 1.5; }
